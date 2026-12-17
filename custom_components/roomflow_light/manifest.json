@@ -1,0 +1,23 @@
+{
+  "domain": "roomflow_light",
+  "name": "RoomFlow Light",
+  "after_dependencies": [
+    "light",
+    "scene"
+  ],
+  "codeowners": [
+    "@Nero8Eye"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http",
+    "frontend",
+    "panel_custom"
+  ],
+  "documentation": "https://github.com/Nero8Eye/roomflow-light",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Nero8Eye/roomflow-light/issues",
+  "requirements": [],
+  "version": "0.8.5"
+}
